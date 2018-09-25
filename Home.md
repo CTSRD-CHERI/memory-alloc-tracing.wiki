@@ -6,4 +6,4 @@ Trace dir                                  | Callstacks |     Drops %    | Notes
 20180913_142618-chromium-dlmalloc_nonreuse | symbols, mmap/munmap |       0        | [dlmalloc_nonreuse](https://github.com/Jerryxia32/dlmalloc_nonreuse/tree/4bcb89c4b3a9f05be93da64430fd7ec92936688e)
 20180911_164817-chromium-dlmalloc          | symbols, mmap/munmap |                | [dlmalloc](https://github.com/Jerryxia32/dlmalloc_nonreuse/tree/6aa2bd4f47ab1ffe7c399cba032359f09590a4f6)
 20180911_120726-chromium-jemalloc          | hex, full (but not free's) |                |
-20180907_163945-chromium-jemalloc          | caller+depth, full |                        | Prebuilt Chromium (see [notes/chromium-prebuilt-vs-custom-build.txt](https://github.com/CTSRD-CHERI/memory-alloc-tracing/blob/master/notes/chromium-prebuilt-vs-custom-build.txt))
+20180907_163945-chromium-jemalloc          | caller+depth, full |                        | Prebuilt Chromium (see [notes](https://github.com/CTSRD-CHERI/memory-alloc-tracing/blob/master/notes/chromium-prebuilt-vs-custom-build.txt))
