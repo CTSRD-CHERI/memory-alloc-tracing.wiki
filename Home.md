@@ -1,4 +1,4 @@
-Table of the traces available under `/usr/groups/ctsrd/memory-alloc-tracing/runs`.
+Table of the traces available under `/usr/groups/ctsrd/memory-alloc-tracing/runs`:
 
 
 Trace dir                                  | Callstacks |     Drops %    | Notes
