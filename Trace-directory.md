@@ -9,4 +9,4 @@ Trace dir                                  | Callstacks |     Complete?* | Notes
 20180907_163945-chromium-jemalloc          | caller+depth, full |          Y              | Prebuilt Chromium (fewer allocation calls traced, see [notes](https://github.com/CTSRD-CHERI/memory-alloc-tracing/blob/master/notes/chromium-prebuilt-vs-custom-build.txt))
 
 
-\* Some traces will exhibit dropped samples due to trace buffer overflows.  Incomplete traces may be missing regions from the trace.
+\* Some traces will exhibit dropped samples due to trace buffer overflows.  Incomplete traces may be missing regions.  I believe the missing regions can be in strides, since the buffers are per-core and I believe that each can overflow independently.
