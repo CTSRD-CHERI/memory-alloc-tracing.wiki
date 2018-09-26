@@ -1,1 +1,0 @@
-* Some traces will exhibit dropped samples due to trace buffer overflows.  Incomplete traces may be missing regions from the trace.
