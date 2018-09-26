@@ -4,5 +4,5 @@ There are three types of trace lines:
 * address-space sample: `timestamp<tab>addr-space-size<tab>addr-space-to-sweep`
 
 There are two types of file-name formats:
-* \*-run-info-\* files intermix trace lines with address-space sample lines in timestamp order
+* \*-run-info-\* files intermix call trace lines with address-space sample lines in timestamp order
 * \*-malloc-trace-\* files contain only call traces
