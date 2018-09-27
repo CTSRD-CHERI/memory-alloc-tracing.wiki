@@ -10,4 +10,4 @@ Trace dir                                  | Callstacks |     Complete?* | Notes
 
 
 \* Some traces will exhibit dropped samples due to trace buffer overflows.  Incomplete traces may be missing regions.  I believe such regions can be sparse traces rather than completely vanished trace segments, since the buffers are per-core and I believe that each can overflow independently in multi-threaded workloads.
-Note: all traces are fixed up, regardless of their completeness.  See the comments in [fixup-trace.py](https://github.com/CTSRD-CHERI/memory-alloc-analysis/blob/master/util/fixup-trace.py) for an explanation of how they are fixed.
+*Note:* all traces are fixed up, regardless of their completeness.  See the comments in [fixup-trace.py](https://github.com/CTSRD-CHERI/memory-alloc-analysis/blob/master/util/fixup-trace.py) for an explanation of how they are fixed.
